@@ -1,0 +1,22 @@
+{
+    "items": [
+        {
+            "name": "Lars Kongo",
+            "role": "Big boss",
+            "email": "bosslars@hotmale.com",
+            "picture": "LarsKongo.jpg"
+        },
+        {
+            "name": "Donny Donut",
+            "role": "money guy",
+            "email": "real_boss@cybermount.com",
+            "picture": "themoneyguy.jpg"
+        },
+        {
+            "name": "Dr. Evil",
+            "role": "CEO",
+            "email": "the_real_sigma@alphamale.com",
+            "picture": "dr_evil.jpg"
+        }
+    ]
+}

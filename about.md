@@ -1,0 +1,60 @@
+---
+layout: layout.html
+---
+
+<header class="about-hero">
+        <div class="about-hero-content">
+            <h1>Who We Are</h1>
+            <p>Operating in the shadows, shaping the unseen.</p>
+        </div>
+    </header>
+    <section class="about-story">
+        <h2>The Origin</h2>
+        <p class="fade-in">No one knows when The Black Box was formed.</p>
+        <p class="fade-in">We exist where others fear to tread.</p>
+        <p class="fade-in">We operate in the spaces between truth and deception.</p>
+    </section>    
+    <section class="about-mission">
+        <h2>Our Mission</h2>
+        <p class="fade-in">Our mission is to provide specialized services to uncover hidden truths.</p>
+        <p class="fade-in">Analyze complex data, and ensure our clients' safety & satisfaction.</p>
+    </section>
+    <section class="about-values">
+        <h2>Our Core Values</h2>
+        <ul>
+            <li class="fade-in">Secrecy - We operate in the shadows to protect our clients.</li>
+            <li class="fade-in">Precision - Every action we take is calculated and deliberate.</li>
+            <li class="fade-in">Exclusivity - Our services are not for everyone, only for those who truly needs them.</li>
+            <li class="fade-in">Adaptivity - We evolve with every challenge, no matter how complex.</li>
+        </ul>
+    </section>
+    <section class="about-quote">
+        <h2 class="visually-hidden">Inspirational Quote</h2>
+        <blockquote class="fade-in">We are the hand that shapes the world,<br> we are The Black Box.</blockquote>
+    </section>
+    <section class="about-team">
+        <h2>Our Specialists</h2>
+        <div class="team-container">
+            <div class="team-member">
+                <img src="/img/Profile-Pic-Shadow.webp" alt="Anonymous Specialist - Shadow"> <!-- Placeholder image -->
+                <p class="codename">Codename: Shadow</p>
+                <p><span class="description">A master of stealth and deception. Operates in the shadows, unseen and unheard.</span></p>
+            </div>
+            <div class="team-member">
+                <img src="/img/Ghost-pfp.jpeg" alt="Anonymous Specialist - Ghost"> <!-- Placeholder image -->
+                <p>Codename: Ghost</p>
+            </div>
+            <div class="team-member">
+                <img src="/img/Specter-pfp.jpeg" alt="Anonymous Specialist - Specter"> <!-- Placeholder image -->
+                <p>Codename: Specter</p>
+            </div>
+            <div class="team-member">
+                <img src="/img/Phantom-pfp.jpeg" alt="Anonymous Specialist - Phantom"> <!-- Placeholder image -->
+                <p>Codename: Phantom</p>
+            </div>
+            <div class="team-member">
+                <img src="/img/Reaper-pfp.jpeg" alt="Anonymous Specialist - Reaper"> <!-- Placeholder image -->
+                <p>Codename: Reaper</p> "<!-- Placeholder name -->
+            </div>
+        </div>
+    </section>
