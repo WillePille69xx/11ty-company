@@ -1,7 +1,7 @@
 ---
 layout: layout.html
 ---
-    <div class="Services-hero">
+<div class="Services-hero">
       <div class="Services-hero-content">
           <h1>Our Services</h1>
           <p>We offer a range of specialized services to meet your needs.</p>
@@ -58,13 +58,13 @@ layout: layout.html
     STATUS: NULL TRACE
         </pre>
 
-        <button class="button"></button>
+        <button class="button">Get Service</button>
       </div>
     </section>
     
     <section class="services">
       <button class="accordion">Mercenary Operations</button>
-      <div class="panel">
+      <div class="panel" id="mercenary-operations">
         <h3>Overview</h3>
         <p>
           When diplomacy and money fail, only precision and force remain. Our teams operate without borders, bringing decisive outcomes to high-risk engagements.

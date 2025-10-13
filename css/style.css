@@ -86,6 +86,22 @@ body {
     border-radius: 8px;
 }
 
+.light-mode .contact-hero::before {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.light-mode .contact-hero-content {
+    color: #1e1e1e;
+}
+
+.light-mode .hero-content h1 {
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.light-mode .contacts p {
+    color: floralwhite;
+}
 
 #darkModeToggle {
     position: fixed;
@@ -262,6 +278,11 @@ img {
     margin: 10px;
 }
 
+.card a {
+    text-decoration: none;
+    color: inherit;
+}
+
 .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(241, 196, 15, 0.5);
@@ -297,6 +318,27 @@ footer::before {
     height: 4px;
     background: #f1c40f;
     animation: slideLine 4s linear infinite, pulseEffect 2s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem; /* Adjust font size for smaller screens */
+    }
+
+    .cta-button {
+        font-size: 1.2rem; /* Adjust button size for smaller screens */
+        padding: 10px 20px; /* Adjust padding for smaller screens */
+    }
+
+    .main-content {
+        flex-direction: column; /* Stack cards vertically on small screens */
+        align-items: center; /* Center cards */
+    }
+
+    .card {
+        flex: 1 1 100%; /* Full width cards on small screens */
+        max-width: 400px; /* Limit max width for better readability */
+    }
 }
 
 
@@ -666,7 +708,7 @@ body {
 .contact-hero {
     height: 80vh;
     background-image: url('/img/contact.png'); /* Background image| Ill use a dark and mysterius one*/
-    background-size:cover;
+    background-size: 300px;
     background-attachment: fixed;
     display: flex;
     align-items: center;
@@ -696,3 +738,83 @@ body {
     letter-spacing: 3px;
     text-shadow: 0 0 10px rgba(241, 196, 15, 0.8);
 }
+
+.contacts {
+    padding: 80px 10%;
+    background: linear-gradient(180deg, #1a1a1a, #222);
+    color: #f1f1f1;
+}
+
+.contacts ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 20px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(39, 39, 39, 0.8);
+    border-left: 4px solid #f1c40f;
+    padding: 20px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    background: #f1c40f;
+    color: #111;
+    transform: translateX(5px);
+    box-shadow: 0 0 15px rgba(241, 196, 15, 0.5);
+}
+
+.contact-info h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.contact-info .role {
+    color: #d4ac0d;
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.contact-info .email {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.contact-img img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #f1c40f;
+}
+
+
+.contacts ul li {
+    background:rgba(39, 39, 39, 0.8);
+    color: #f1c40f;
+    margin: 10px 0;
+    padding-left: 10px 20px;
+    border-left: 4px solid #f1c40f;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+
+}
+
+.contacts ul li:hover {
+    background: #f1c40f; /* gold on hover */
+    color: #111; 
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+
+    transform: translateX(5px);
+    box-shadow: 0 0 10px rgba(241, 196, 15, 0.5);
+}
+

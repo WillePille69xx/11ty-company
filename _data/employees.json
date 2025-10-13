@@ -1,22 +1,76 @@
 {
     "items": [
         {
-            "name": "Lars Kongo",
-            "role": "Big boss",
-            "email": "bosslars@hotmale.com",
-            "picture": "LarsKongo.jpg"
+            "name": "Codename: Shadow",
+            "role": "Master of Stealth and Deception",
+            "email": "shadow@theblackbox.com",
+            "picture": "Profile-Pic-Shadow.webp"
         },
         {
-            "name": "Donny Donut",
-            "role": "money guy",
-            "email": "real_boss@cybermount.com",
-            "picture": "themoneyguy.jpg"
+            "name": "Codename: Ghost",
+            "role": "Anonymous Specialist – Operates Unseen",
+            "email": "ghost@theblackbox.com",
+            "picture": "Ghost-pfp.jpeg"
         },
         {
-            "name": "Dr. Evil",
-            "role": "CEO",
-            "email": "the_real_sigma@alphamale.com",
-            "picture": "dr_evil.jpg"
+            "name": "Codename: Specter",
+            "role": "Recon and Digital Surveillance Expert",
+            "email": "specter@theblackbox.com",
+            "picture": "Specter-pfp.jpeg"
+        },
+        {
+            "name": "Codename: Phantom",
+            "role": "Infiltration and Disguise Specialist",
+            "email": "phantom@theblackbox.com",
+            "picture": "Phantom-pfp.jpeg"
+        },
+        {
+            "name": "Codename: Reaper",
+            "role": "Operations Lead – Final Execution",
+            "email": "reaper@theblackbox.com",
+            "picture": "Reaper-pfp.jpeg"
+        },
+        {
+            "name": "Codename: Cipher",
+            "role": "Encryption and Data Decryption Analyst",
+            "email": "cipher@theblackbox.com",
+            "picture": "Cipher-pfp.jpeg"
+        },
+        {
+            "name": "Codename: Nexus",
+            "role": "Network Penetration and Systems Engineer",
+            "email": "nexus@theblackbox.com",
+            "picture": "Nexus-pfp.jpeg"
+        },
+        {
+            "name": "Codename: Oracle",
+            "role": "Strategic Intelligence and Future Operations Planner",
+            "email": "oracle@theblackbox.com",
+            "picture": "Oracle-pfp.jpeg"
+        },
+        {
+            "name": "Codename: Vex",
+            "role": "Internal Operations Auditor – Keeps Everyone in Line",
+            "email": "vex@theblackbox.com",
+            "picture": "Vex-pfp.jpeg"
+        },
+        {
+            "name": "Codename: Raven",
+            "role": "Transport, Extraction and Recon Logistics",
+            "email": "raven@theblackbox.com",
+            "picture": "Raven-pfp.jpeg"
+        },
+        {
+            "name": "Codename: Forge",
+            "role": "Weapons Engineer and Equipment Fabricator",
+            "email": "forge@theblackbox.com",
+            "picture": "Forge-pfp.jpeg"
+        },
+        {
+            "name": "Codename: The Director",
+            "role": "Command and Oversight – The Invisible Hand Behind the Black Box",
+            "email": "director@theblackbox.com",
+            "picture": "TheDirector-pfp.jpeg"
         }
     ]
 }

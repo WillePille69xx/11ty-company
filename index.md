@@ -4,19 +4,23 @@ layout: layout.html
 <body>
     <header class="hero">
         <div class="hero-content">
-            <h1><span class="small-word">The</span><br> Black <br><span class="big-word">Box</span></h1>
+            <h1><span class="small-word">The</span><br>Black<br><span class="big-word">Box</span></h1>
             <a href="#" class="cta-button">Get Started</a>
         </div>
     </header>
     <div class="container">
         <div class="main-content">
             <div class="card">
-                <h2>Secret Services</h2>
-                <p>We provide specialized services to uncover hidden truths, analyze complex data, and protect your identity with the highest level of discretion.</p>
+                <a href="/services">
+                    <h2>Secret Services</h2>
+                    <p>We provide specialized services to uncover hidden truths, analyze complex data, and protect your identity with the highest level of discretion.</p>
+                </a>
             </div>
             <div class="card">
-                <h2>Mercenary Operations</h2>
-                <p>Our expertise extends to covert operations, including high-stakes mercenary jobs and more. When secrecy is critical, we deliver results.</p>
+                <a href="/services#mercenary-operations">
+                    <h2>Mercenary Operations</h2>
+                    <p>Our expertise extends to covert operations, including high-stakes mercenary jobs and more. When secrecy is critical, we deliver results.</p>
+                </a>
             </div>
             <div class="card">
                 <h2>Advanced Analysis</h2>
@@ -28,3 +32,4 @@ layout: layout.html
             </div>
         </div>
     </div>
+</body>
